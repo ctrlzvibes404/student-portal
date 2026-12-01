@@ -1,0 +1,205 @@
+
+/* ==============================
+   ATTENDANCE PAGE
+================================ */
+
+.attendance-page {
+  padding: 30px;
+  background: #f4f6fa;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.attendance-page h1 {
+  font-size: 32px;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.attendance-page > p {
+  color: #64748b;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+/* ==============================
+   ATTENDANCE FORM
+================================ */
+
+.attendance-page .student-form {
+  background: #ffffff;
+  padding: 28px;
+  margin-top: 28px;
+  margin-bottom: 28px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.attendance-page .student-form h2 {
+  color: #192957;
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+
+.attendance-page .student-form form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.attendance-page .student-form select,
+.attendance-page .student-form input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+  background: #ffffff;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.attendance-page .student-form select:focus,
+.attendance-page .student-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
+}
+
+/* ==============================
+   STUDENT ATTENDANCE LIST
+================================ */
+
+.attendance-page .student-list {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+  margin-top: 28px;
+}
+
+.attendance-page .student-list h2 {
+  color: #192957;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.attendance-page .student-list p {
+  color: #334155;
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+
+/* ==============================
+   ATTENDANCE TABLE
+================================ */
+
+.attendance-page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #ffffff;
+}
+
+.attendance-page table th {
+  background: #eef2f7;
+  color: #172033;
+  padding: 16px;
+  text-align: left;
+  font-size: 16px;
+}
+
+.attendance-page table td {
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #334155;
+  font-size: 15px;
+}
+
+.attendance-page table tr:hover {
+  background: #f8fafc;
+}
+
+/* ==============================
+   PRESENT / ABSENT DROPDOWN
+================================ */
+
+.attendance-page table td select {
+  min-width: 130px;
+  padding: 9px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+}
+
+.attendance-page table td select:focus {
+  border-color: #2563eb;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+  .attendance-page {
+    padding: 15px;
+  }
+
+  .attendance-page h1 {
+    font-size: 26px;
+  }
+
+  .attendance-page .student-form,
+  .attendance-page .student-list {
+    padding: 18px;
+  }
+
+  .attendance-page .student-form form {
+    grid-template-columns: 1fr;
+  }
+
+  .attendance-page .student-list {
+    overflow-x: auto;
+  }
+
+  .attendance-page table {
+    min-width: 550px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .attendance-page h1 {
+    font-size: 23px;
+  }
+
+  .attendance-page .student-form h2,
+  .attendance-page .student-list h2 {
+    font-size: 20px;
+  }
+
+}
+
+
+/* SAVE ATTENDANCE BUTTON */
+
+.save-attendance-btn {
+  margin-top: 25px;
+  padding: 13px 25px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.save-attendance-btn:hover {
+  background: #1d4ed8;
+}

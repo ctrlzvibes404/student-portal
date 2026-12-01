@@ -1,0 +1,226 @@
+
+.fees-page {
+  padding-bottom: 30px;
+}
+
+.fee-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.fee-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.fee-card h3 {
+  color: #64748b;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.fee-card h2 {
+  color: #2563eb;
+  font-size: 26px;
+  margin: 0;
+}
+
+.fee-form,
+.fee-history {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.fee-form h2,
+.fee-history h2 {
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+.fee-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fee-form label {
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.fee-form input,
+.fee-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.student-fee-details {
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.student-fee-details p {
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.fee-warning {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.save-fee-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.save-fee-btn:hover {
+  background: #1d4ed8;
+}
+
+.cancel-fee-btn {
+  background: #64748b;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.cancel-fee-btn:hover {
+  background: #475569;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.fee-history table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.fee-history th,
+.fee-history td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.fee-history th {
+  background: #edf2f7;
+  color: #1e293b;
+}
+
+.fee-history tr:hover {
+  background: #f8fafc;
+}
+
+/* Payment Status */
+
+.payment-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.payment-status.paid {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.payment-status.partial {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.payment-status.pending {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.payment-status.not-set {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+/* Payment Action Buttons */
+
+.payment-actions {
+  white-space: nowrap;
+}
+
+.edit-payment-btn,
+.delete-payment-btn {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  margin-right: 6px;
+  font-size: 13px;
+}
+
+.edit-payment-btn {
+  background: #2563eb;
+}
+
+.edit-payment-btn:hover {
+  background: #1d4ed8;
+}
+
+.delete-payment-btn {
+  background: #dc2626;
+}
+
+.delete-payment-btn:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 900px) {
+  .fee-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .fee-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .fee-form,
+  .fee-history {
+    padding: 15px;
+  }
+
+  .student-fee-details p {
+    flex-direction: column;
+  }
+}
